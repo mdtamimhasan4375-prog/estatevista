@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buy & rent homes · EstateVista</title><meta name="description" content="EstateVista — find, tour and finance your next home.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="listings">
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">🏡</span>Estate<span>Vista</span></a>
+<button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+<nav class="links" id="navLinks"><a href="index.html" class="">Home</a><a href="listings.html" class="active">Buy & Rent</a><a href="agents.html" class="">Agents</a><a href="sell.html" class="">Sell</a><a href="calculator.html" class="">Calculator</a><a href="about.html" class="">About</a><a href="contact.html" class="">Contact</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+<span id="authSlot"></span>
+</div></header>
+<main>
+<section class="block"><div class="wrap"><span class="eyebrow">Listings</span><h1 style="font-size:2.4rem">Homes for sale &amp; rent</h1>
+<div class="filters">
+<label>Search<input id="fQ" placeholder="City, area or name"></label>
+<label>Status<select id="fStatus"><option value="">Buy + rent</option><option>For Sale</option><option>For Rent</option></select></label>
+<label>Type<select id="fType"><option value="">All types</option><option>House</option><option>Apartment</option><option>Townhouse</option><option>Villa</option></select></label>
+<label>City<select id="fCity"></select></label>
+<label>Min beds<select id="fBeds"><option value="0">Any</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option></select></label>
+<label>Max price (sale)<select id="fMax"><option value="0">No max</option><option value="400000">$400k</option><option value="700000">$700k</option><option value="1000000">$1M</option><option value="1500000">$1.5M</option></select></label>
+<label>Sort by<select id="fSort"><option value="featured">Featured</option><option value="low">Price: low → high</option><option value="high">Price: high → low</option><option value="sqft">Largest first</option><option value="beds">Most bedrooms</option></select></label>
+</div>
+<p class="muted" id="count"></p><div class="grid c3" id="results"></div></div></section></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><div class="logo" style="color:#fff"><span class="mark">🏡</span>Estate<span>Vista</span></div>
+<p style="color:#b9c9bd">A fictional demo real-estate platform. Every listing, agent and price here is illustrative — no real property is offered and no credential is ever collected.</p></div>
+<div><h4>Explore</h4><a href="listings.html">Buy &amp; rent</a><a href="agents.html">Our agents</a><a href="sell.html">Sell your home</a><a href="calculator.html">Mortgage calculator</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Account</h4><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="forgot.html">Forgot password</a><a href="faq.html">Help centre</a></div>
+</div><div class="foot-bottom"><span>© <span id="year"></span> EstateVista (demo brand). All rights reserved.</span><span>Demo login only — passwords are never sent or stored.</span></div></div></footer>
+<script src="script.js"></script></body></html>

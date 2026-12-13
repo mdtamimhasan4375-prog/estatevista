@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sell your home · EstateVista</title><meta name="description" content="EstateVista — find, tour and finance your next home.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="sell">
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">🏡</span>Estate<span>Vista</span></a>
+<button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+<nav class="links" id="navLinks"><a href="index.html" class="">Home</a><a href="listings.html" class="">Buy & Rent</a><a href="agents.html" class="">Agents</a><a href="sell.html" class="active">Sell</a><a href="calculator.html" class="">Calculator</a><a href="about.html" class="">About</a><a href="contact.html" class="">Contact</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+<span id="authSlot"></span>
+</div></header>
+<main>
+<section class="block"><div class="wrap"><span class="eyebrow">Sell with EstateVista</span><h1 style="font-size:2.4rem">What is your home worth today?</h1>
+<div class="grid c2" style="align-items:start">
+<div class="panel"><h3>Instant valuation estimate</h3>
+<div class="range-row"><label>Home size</label><b id="vSqftOut"></b></div>
+<input type="range" id="vSqft" min="500" max="6000" step="50" value="1800">
+<div class="grid c2"><div class="field"><label>City</label><select id="vCity"><option>Austin</option><option>Seattle</option><option>Miami</option><option>Chicago</option><option>Denver</option><option>Dallas</option><option>Other</option></select></div>
+<div class="field"><label>Bedrooms</label><select id="vBeds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></div></div>
+<div class="field"><label>Condition</label><select id="vCond"><option value="0.88">Needs work</option><option value="1" selected>Good</option><option value="1.08">Recently renovated</option><option value="1.15">Luxury finish</option></select></div>
+<p class="muted small" style="margin-bottom:.2rem">Estimated value</p><div class="big-num" id="vEstimate"></div>
+<p class="muted">Likely range <b id="vRange"></b>. Illustrative demo estimate, not an appraisal.</p></div>
+<div class="panel"><h3>List your home</h3><p class="muted">Tell us about the property and an agent will arrange photography, floor plan and launch.</p>
+<form id="listForm" novalidate>
+<div class="field"><label>Your name</label><input name="name" data-rule="name" placeholder="Full name"><div class="err">Please enter your name.</div></div>
+<div class="field"><label>Email</label><input name="email" type="email" data-rule="email" placeholder="you@example.com"><div class="err">Enter a valid email address.</div></div>
+<div class="field"><label>Property address</label><input name="address" data-rule="required" placeholder="Street, city"><div class="err">Enter the property address.</div></div>
+<div class="grid c2"><div class="field"><label>Type</label><select name="type"><option>House</option><option>Apartment</option><option>Townhouse</option><option>Villa</option></select></div>
+<div class="field"><label>Asking price ($)</label><input name="price" type="number" min="10000" data-rule="required" placeholder="650000"><div class="err">Enter an asking price.</div></div></div>
+<div class="field"><label>Anything we should know?</label><textarea name="notes" rows="3" placeholder="Renovations, timeline, tenants…"></textarea></div>
+<button class="btn primary" style="width:100%;justify-content:center">Request listing visit</button>
+<p class="small muted" style="text-align:center">Demo form — nothing is sent or stored on a server.</p></form></div>
+</div>
+<div class="grid c3" style="margin-top:1.4rem">
+<div class="panel"><h3>📸 Pro photography</h3><p class="muted">Twilight shoots and drone angles included in every listing package.</p></div>
+<div class="panel"><h3>📣 2.1M monthly viewers</h3><p class="muted">Your home in front of serious buyers from day one, with weekly performance reports.</p></div>
+<div class="panel"><h3>🧾 Transparent fees</h3><p class="muted">One clear commission, agreed in writing before launch. No surprise charges, ever.</p></div>
+</div></div></section></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><div class="logo" style="color:#fff"><span class="mark">🏡</span>Estate<span>Vista</span></div>
+<p style="color:#b9c9bd">A fictional demo real-estate platform. Every listing, agent and price here is illustrative — no real property is offered and no credential is ever collected.</p></div>
+<div><h4>Explore</h4><a href="listings.html">Buy &amp; rent</a><a href="agents.html">Our agents</a><a href="sell.html">Sell your home</a><a href="calculator.html">Mortgage calculator</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Account</h4><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="forgot.html">Forgot password</a><a href="faq.html">Help centre</a></div>
+</div><div class="foot-bottom"><span>© <span id="year"></span> EstateVista (demo brand). All rights reserved.</span><span>Demo login only — passwords are never sent or stored.</span></div></div></footer>
+<script src="script.js"></script></body></html>

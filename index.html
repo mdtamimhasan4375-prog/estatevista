@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find your next home · EstateVista</title><meta name="description" content="EstateVista — find, tour and finance your next home.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home">
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">🏡</span>Estate<span>Vista</span></a>
+<button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+<nav class="links" id="navLinks"><a href="index.html" class="active">Home</a><a href="listings.html" class="">Buy & Rent</a><a href="agents.html" class="">Agents</a><a href="sell.html" class="">Sell</a><a href="calculator.html" class="">Calculator</a><a href="about.html" class="">About</a><a href="contact.html" class="">Contact</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+<span id="authSlot"></span>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+<span class="eyebrow">EstateVista · Homes with a view</span>
+<h1>Find a home that fits the life you are building.</h1>
+<p class="muted" style="font-size:1.1rem">Browse verified-style listings, book tours in two taps, estimate your mortgage and track saved homes — all in one calm, clear place.</p>
+<form class="searchbar" id="heroSearch"><input id="heroQ" placeholder="Search city, area or home name…">
+<select id="heroType"><option value="">All types</option><option>House</option><option>Apartment</option><option>Townhouse</option><option>Villa</option></select>
+<button class="btn primary">Search homes</button></form>
+<div class="stats"><div><b>12k+</b><span class="muted small">Homes listed</span></div><div><b>480</b><span class="muted small">Local agents</span></div><div><b>4.9★</b><span class="muted small">Buyer rating</span></div><div><b>21 days</b><span class="muted small">Median to offer</span></div></div>
+</div><div class="hero-art"><svg viewBox="0 0 520 380" role="img" aria-label="Illustration of homes at sunset"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d9a0"/><stop offset=".6" stop-color="#e9b877"/><stop offset="1" stop-color="#c97e4e"/></linearGradient></defs><rect width="520" height="380" fill="url(#sky)"/><circle cx="420" cy="80" r="42" fill="#fff3d6"/><path d="M0 300 Q140 255 280 292 T520 285 V380 H0Z" fill="#14532d"/><g><rect x="180" y="185" width="170" height="110" rx="6" fill="#fff8ec"/><path d="M165 190 L265 118 L365 190Z" fill="#7c4a21"/><rect x="248" y="232" width="36" height="63" rx="4" fill="#14532d"/><rect x="198" y="208" width="34" height="34" rx="4" fill="#ffd98a"/><rect x="300" y="208" width="34" height="34" rx="4" fill="#ffd98a"/></g><g opacity=".92"><rect x="60" y="228" width="95" height="70" rx="5" fill="#f3e3c2"/><path d="M50 232 L108 188 L166 232Z" fill="#93582a"/><rect x="380" y="222" width="100" height="76" rx="5" fill="#f7ead0"/><path d="M370 226 L430 180 L490 226Z" fill="#6d3f1c"/></g><g fill="#0f3d22"><circle cx="140" cy="262" r="30"/><rect x="136" y="282" width="9" height="30"/><circle cx="372" cy="270" r="24"/><rect x="369" y="286" width="8" height="24"/></g></svg></div></div></section>
+<section class="block"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Featured</span><h2>Homes people are touring this week</h2></div><a class="btn ghost" href="listings.html">See all listings →</a></div>
+<div class="grid c3" id="featured"></div></div></section>
+<section class="block" style="background:var(--surface2)"><div class="wrap"><div class="section-head"><div><span class="eyebrow">How it works</span><h2>From search to keys, without the chaos</h2></div></div>
+<div class="grid c4">
+<div class="panel"><h3>🔎 Search &amp; filter</h3><p class="muted">Filter by city, type, beds and budget; sort by price or size. Save favourites with one tap.</p><a class="btn ghost small" href="listings.html">Start searching</a></div>
+<div class="panel"><h3>📅 Book a tour</h3><p class="muted">Pick a date and time, in person or by video call. Tours appear instantly in your dashboard.</p><a class="btn ghost small" href="dashboard.html">My tours</a></div>
+<div class="panel"><h3>🧮 Know your numbers</h3><p class="muted">Mortgage calculator and instant home valuation keep every decision grounded in real figures.</p><a class="btn ghost small" href="calculator.html">Open calculator</a></div>
+<div class="panel"><h3>🤝 Agent by your side</h3><p class="muted">Local specialists for buying, selling, luxury and relocation — rated by real clients.</p><a class="btn ghost small" href="agents.html">Meet the agents</a></div>
+</div></div></section>
+<section class="block"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Agents</span><h2>Top-rated this month</h2></div><a class="btn ghost" href="agents.html">All agents →</a></div>
+<div class="grid c3" id="homeAgents"></div></div></section>
+<section class="block"><div class="wrap"><div class="panel" style="display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center" id="newsPanel">
+<div><span class="eyebrow">Market notes</span><h2>New listings &amp; price drops, weekly</h2><p class="muted">One short email every Friday. No spam, unsubscribe anytime. (Demo form — nothing is sent.)</p></div>
+<form id="newsletter" novalidate><div class="field"><label>Email address</label><input name="email" type="email" data-rule="email" placeholder="you@example.com"><div class="err">Enter a valid email address.</div></div>
+<button class="btn brass" style="width:100%;justify-content:center">Subscribe free</button></form></div></div></section></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><div class="logo" style="color:#fff"><span class="mark">🏡</span>Estate<span>Vista</span></div>
+<p style="color:#b9c9bd">A fictional demo real-estate platform. Every listing, agent and price here is illustrative — no real property is offered and no credential is ever collected.</p></div>
+<div><h4>Explore</h4><a href="listings.html">Buy &amp; rent</a><a href="agents.html">Our agents</a><a href="sell.html">Sell your home</a><a href="calculator.html">Mortgage calculator</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Account</h4><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="forgot.html">Forgot password</a><a href="faq.html">Help centre</a></div>
+</div><div class="foot-bottom"><span>© <span id="year"></span> EstateVista (demo brand). All rights reserved.</span><span>Demo login only — passwords are never sent or stored.</span></div></div></footer>
+<script src="script.js"></script></body></html>

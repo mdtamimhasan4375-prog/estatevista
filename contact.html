@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact us · EstateVista</title><meta name="description" content="EstateVista — find, tour and finance your next home.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="contact">
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">🏡</span>Estate<span>Vista</span></a>
+<button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+<nav class="links" id="navLinks"><a href="index.html" class="">Home</a><a href="listings.html" class="">Buy & Rent</a><a href="agents.html" class="">Agents</a><a href="sell.html" class="">Sell</a><a href="calculator.html" class="">Calculator</a><a href="about.html" class="">About</a><a href="contact.html" class="active">Contact</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+<span id="authSlot"></span>
+</div></header>
+<main>
+<section class="block"><div class="wrap"><span class="eyebrow">Contact</span><h1 style="font-size:2.4rem">Talk to a human</h1>
+<div class="grid c2" style="align-items:start">
+<div class="panel"><h3>Send a message</h3><form id="contactForm" novalidate>
+<div class="field"><label>Your name</label><input name="name" data-rule="name" placeholder="Full name"><div class="err">Please enter your name.</div></div>
+<div class="field"><label>Email</label><input name="email" type="email" data-rule="email" placeholder="you@example.com"><div class="err">Enter a valid email address.</div></div>
+<div class="field"><label>Topic</label><select name="topic"><option>Buying a home</option><option>Selling a home</option><option>Renting</option><option>Mortgage advice</option><option>Something else</option></select></div>
+<div class="field"><label>Message</label><textarea name="message" rows="4" data-rule="required" placeholder="How can we help?"></textarea><div class="err">Write a short message first.</div></div>
+<button class="btn primary" style="width:100%;justify-content:center">Send message</button>
+<p class="small muted" style="text-align:center">Demo form — nothing is sent anywhere.</p></form></div>
+<div>
+<div class="panel" style="margin-bottom:1.2rem"><h3>📍 Head office</h3><p class="muted">400 Vista Avenue, Suite 12<br>Austin, TX 78704 (fictional)</p>
+<p class="muted">📞 +1 (555) 010-4400<br>✉️ hello@estatevista.example</p></div>
+<div class="panel"><h3>🕘 Opening hours</h3><table>
+<tr><td>Monday – Friday</td><td style="text-align:right">9:00 AM – 7:00 PM</td></tr>
+<tr><td>Saturday</td><td style="text-align:right">10:00 AM – 5:00 PM</td></tr>
+<tr><td>Sunday</td><td style="text-align:right">Tours by appointment</td></tr></table>
+<p style="margin-top:1rem"><a class="btn ghost small" href="faq.html">Read the FAQ first →</a></p></div>
+</div></div></div></section></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><div class="logo" style="color:#fff"><span class="mark">🏡</span>Estate<span>Vista</span></div>
+<p style="color:#b9c9bd">A fictional demo real-estate platform. Every listing, agent and price here is illustrative — no real property is offered and no credential is ever collected.</p></div>
+<div><h4>Explore</h4><a href="listings.html">Buy &amp; rent</a><a href="agents.html">Our agents</a><a href="sell.html">Sell your home</a><a href="calculator.html">Mortgage calculator</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Account</h4><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="forgot.html">Forgot password</a><a href="faq.html">Help centre</a></div>
+</div><div class="foot-bottom"><span>© <span id="year"></span> EstateVista (demo brand). All rights reserved.</span><span>Demo login only — passwords are never sent or stored.</span></div></div></footer>
+<script src="script.js"></script></body></html>

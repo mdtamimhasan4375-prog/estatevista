@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My dashboard · EstateVista</title><meta name="description" content="EstateVista — find, tour and finance your next home.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="dashboard">
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">🏡</span>Estate<span>Vista</span></a>
+<button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+<nav class="links" id="navLinks"><a href="index.html" class="">Home</a><a href="listings.html" class="">Buy & Rent</a><a href="agents.html" class="">Agents</a><a href="sell.html" class="">Sell</a><a href="calculator.html" class="">Calculator</a><a href="about.html" class="">About</a><a href="contact.html" class="">Contact</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+<span id="authSlot"></span>
+</div></header>
+<main>
+<section class="block"><div class="wrap"><span class="eyebrow">My EstateVista</span><h1 style="font-size:2.4rem">Dashboard</h1>
+<div id="dashMain">
+<div class="panel" style="display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;margin-bottom:1.3rem"><div class="avatar">🏡</div>
+<div style="flex:1;min-width:200px"><h3 style="margin:0" id="dashName"></h3><div class="muted small" id="dashEmail"></div></div>
+<a class="btn ghost small" href="listings.html">Browse homes</a><button class="btn danger small" id="logoutBtn">Log out</button></div>
+<div class="grid c3" style="margin-bottom:1.4rem">
+<div class="kpi"><b id="kpiSaved">0</b>Saved homes</div><div class="kpi"><b id="kpiTours">0</b>Tours booked</div><div class="kpi"><b id="kpiAlerts">0</b>Active alerts</div></div>
+<div class="tabs"><button class="tab active" data-tab="saved">♥ Saved homes</button><button class="tab" data-tab="tours">📅 My tours</button><button class="tab" data-tab="alerts">🔔 Alerts</button><button class="tab" data-tab="settings">⚙️ Settings</button></div>
+<div id="pane-saved"><div class="grid c3" id="savedGrid"></div></div>
+<div id="pane-tours" style="display:none"><div class="panel" id="tourList"></div></div>
+<div id="pane-alerts" style="display:none"><div class="grid c2" style="align-items:start">
+<div class="panel"><h3>Your alerts</h3><div id="alertList"></div></div>
+<div class="panel"><h3>Create an alert</h3><form id="alertForm" novalidate>
+<div class="field"><label>City</label><select name="city"><option>Austin</option><option>Seattle</option><option>Miami</option><option>Chicago</option><option>Denver</option><option>Dallas</option><option>Boston</option><option>Portland</option></select></div>
+<div class="field"><label>Type</label><select name="type"><option>House</option><option>Apartment</option><option>Townhouse</option><option>Villa</option></select></div>
+<div class="field"><label>Max budget ($)</label><input name="max" type="number" min="10000" data-rule="required" placeholder="750000"><div class="err">Enter a max budget.</div></div>
+<button class="btn primary" style="width:100%;justify-content:center">Create alert</button></form></div></div></div>
+<div id="pane-settings" style="display:none"><div class="panel" style="max-width:560px"><h3>Profile settings</h3>
+<form id="profileForm" novalidate><div class="field"><label>Full name</label><input name="name" id="profileName" data-rule="name"><div class="err">Please enter your name.</div></div>
+<div class="field"><label>Email</label><input name="email" id="profileEmail" type="email" data-rule="email"><div class="err">Enter a valid email address.</div></div>
+<div class="field"><label>Preferred city</label><select name="city"><option>Austin</option><option>Seattle</option><option>Miami</option><option>Chicago</option><option>Denver</option><option>Dallas</option></select></div>
+<label class="small" style="display:flex;gap:.5rem;margin-bottom:1rem"><input type="checkbox" checked style="width:auto"> Email me weekly market notes</label>
+<button class="btn primary">Save changes</button></form></div></div>
+</div></div></section></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><div class="logo" style="color:#fff"><span class="mark">🏡</span>Estate<span>Vista</span></div>
+<p style="color:#b9c9bd">A fictional demo real-estate platform. Every listing, agent and price here is illustrative — no real property is offered and no credential is ever collected.</p></div>
+<div><h4>Explore</h4><a href="listings.html">Buy &amp; rent</a><a href="agents.html">Our agents</a><a href="sell.html">Sell your home</a><a href="calculator.html">Mortgage calculator</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Account</h4><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="forgot.html">Forgot password</a><a href="faq.html">Help centre</a></div>
+</div><div class="foot-bottom"><span>© <span id="year"></span> EstateVista (demo brand). All rights reserved.</span><span>Demo login only — passwords are never sent or stored.</span></div></div></footer>
+<script src="script.js"></script></body></html>
